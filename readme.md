@@ -1,4 +1,4 @@
-#this is my local repo
+# This is my local repo
 
 i am learning git and github
 i found it is confusing but easy
