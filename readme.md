@@ -25,3 +25,9 @@ git remote add origin push "url"
 git branch to check on which branch we are currently on
 
 git branch -m to rename branch
+
+git checkout -b {branch name} used to create new branch and movo new branch
+
+git checkout {branch name} used to move b/w branches
+
+git branch -d {branch name} to delete branch
